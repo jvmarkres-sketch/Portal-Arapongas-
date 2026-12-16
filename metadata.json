@@ -1,0 +1,8 @@
+{
+  "name": "Remix Portal Arapongas — Rádio Web \u0026 Notícias Locais",
+  "description": "Portal Arapongas conectado com você: rádio ao vivo, notícias locais de Arapongas e região, previsão do tempo, serviços públicos e programação completa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
